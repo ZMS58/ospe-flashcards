@@ -211,7 +211,7 @@ window.claude?.hot?.snapshot(()=>({S,open:[...open]}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 </script>
 <script>
-  window.goatcounter = { path: function (p) { return '/ospe' + p } };
+  window.goatcounter = { path: function (p) { return p.indexOf('/ospe-flashcards') === 0 ? p : '/ospe-flashcards' + p } };
 </script>
 <script data-goatcounter="https://zms58.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
