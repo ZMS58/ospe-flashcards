@@ -160,7 +160,7 @@ function render(){
       say.onclick=()=>speak(q); row.append(say);
     }
     const f=el("button");
-    const paint=()=>{const o=open.has(j);f.className="flip"+(o?" open":"");f.textContent=o?a:"اضغط / اضغطي للإجابة";f.setAttribute("aria-expanded",o)};
+    const paint=()=>{const o=open.has(j);f.className="flip"+(o?" open":"");f.textContent=o?a:"اضغط";f.setAttribute("aria-expanded",o)};
     f.onclick=()=>{open.has(j)?open.delete(j):open.add(j);paint();allLabel(s)};
     paint(); li.append(row,f); ol.append(li);
   });
